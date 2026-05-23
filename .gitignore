@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.venv/
+.DS_Store
+Thumbs.db
+
+# Large datasets (exceed GitHub limits)
+chest_xray/
+processed_xray/
+
+# Single file > 100 MB
+results/best_model.keras
